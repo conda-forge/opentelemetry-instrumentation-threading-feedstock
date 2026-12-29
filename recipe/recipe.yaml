@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: opentelemetry-instrumentation-threading
-  version: "0.67b1"
+  version: "0.67b2"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/opentelemetry_instrumentation_threading-${{ version }}.tar.gz
-  sha256: 19caf7ea6439112d7dc34e3f2ac418222ebbcd6fe382f3e3b898de830aaa11a0
+  sha256: e4581598a53a669a647d752c3fa7b301268d42a2118d654e7e92109c4ba605b3
 
 build:
   number: 0
